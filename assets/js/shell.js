@@ -130,6 +130,7 @@
             <span class="led-dot led-dot--pulse"></span>
             <span>S22 备赛中</span>
           </span>
+          ${cfg.githubRepo ? `<a class="jh-cmd-trigger" href="${escapeHtml(cfg.githubRepo)}" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span aria-hidden="true">↗</span></a>` : ""}
           <button class="jh-cmd-trigger" id="open-cmd-btn" type="button" aria-label="打开全站速达面板">
             <span>速达</span>
             <span class="cmd-kbd">Ctrl K</span>

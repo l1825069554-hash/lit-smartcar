@@ -24,8 +24,8 @@ window.SITE_CONFIG = {
   lastUpdated: "2026-12-09",
   statusText: "SYS.ONLINE // S22 备赛启动",
 
-  // GitHub 暂未开通，设为 null 后顶栏自动切换为交互式「⌘K 命令终端」入口
-  githubRepo: null,
+  // GitHub 开源仓库地址
+  githubRepo: "https://github.com/l1825069554-hash/lit-smartcar",
 
   nav: [
     { code: "01", label: "遥测总台", href: "index.html", key: "home" },
@@ -75,12 +75,12 @@ window.SITE_CONFIG = {
       badge: "官方抖音号"
     },
     {
-      code: "OSS // REPOSITORY",
-      name: "协会开源代码仓（筹备建设中）",
-      handle: "OPEN HARDWARE & SDK // COMING SOON",
-      desc: "正在整理第 22 届新赛题电磁门测试工程、嘉立创四层主控模板与培训例程，建仓后将于本站同步公开。",
-      url: "contest-watch.html?channel=opensource",
-      badge: "即将开源"
+      code: "OSS // GITHUB",
+      name: "GitHub · 战队官网与开源主仓",
+      handle: "github.com/l1825069554-hash/lit-smartcar",
+      desc: "托管本网站全部开源代码、工程手册、赛题/开源自动同步工作流，后续逐步归档第 22 届测试工程。",
+      url: "https://github.com/l1825069554-hash/lit-smartcar",
+      badge: "MIT 开源"
     }
   ],
 
