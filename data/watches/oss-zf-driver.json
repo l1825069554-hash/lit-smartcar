@@ -1,0 +1,23 @@
+{
+  "id": "oss-zf-driver",
+  "channel": "opensource",
+  "group": "逐飞科技开源库",
+  "adapter": "gitee-release",
+  "title": "SeekFree 逐飞科技 TC264 / TC377 / RT1064 / STC32G 官方开源底层库动态",
+  "sourceUrl": "https://gitee.com/seekfree",
+  "licenseNote": "Gitee 逐飞官方开源组织动态追踪（支持 TC264 / RT1064 / MSPM0 / STC）",
+  "revisions": [
+    {
+      "version": "S22-SDK v3.4",
+      "timestamp": "2026-12-01 16:00",
+      "note": "适配第 22 届无刷电调/涵道风扇跨平台 PWM 驱动与电磁门高速采样例程",
+      "content": "# SeekFree 官方开源底层库第 22 届适配更新\n\n## 核心仓库矩阵（Gitee @SeekFree）\n- Infineon 平台：TC264_Library / TC377_Library（双核/三核硬件浮点，适合视觉与复杂状态控制）\n- NXP 平台：RT1064_Library（600MHz Cortex-M7 高主频图像处理主力）\n- STC / 国产平台：STC32G / AI8051U / MSPM0G3507 开源库（完美契合第 22 届独立电磁门导航检测模块制作）\n\n## 本次更新重点\n- 新增高分辨率 50Hz–400Hz 无刷电调与涵道负压风扇软启动解锁驱动示例（防止上电满油门冲击）。\n- 优化总钻风摄像头与 IPS200 屏幕并口/SPI 刷新帧率，预留多通道 ADC DMA 过采样滤波模板供电磁门组别直接调用。"
+    },
+    {
+      "version": "S21-SDK v3.1",
+      "timestamp": "2026-06-15 11:20",
+      "note": "第 21 届国赛稳定版底层库",
+      "content": "# SeekFree 官方开源底层库基线版\n\n## 核心仓库矩阵（Gitee @SeekFree）\n- 提供 TC264、TC377、RT1064、STC32G 等主流平台标准外设驱动与摄像头采集 Demo。\n\n## 功能特性\n- 包含常规有刷电机 H 桥 PWM 驱动与舵机 50Hz 控制接口。\n- 提供标准逐飞有线/无线串口调试接口函数。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "rule-offroad",
+  "channel": "contest",
+  "group": "制板与场地",
+  "adapter": "csdn",
+  "title": "制板与场地 · 规则导读",
+  "sourceUrl": "https://blog.csdn.net/zhuoqingjoking97298/article/details/171017946",
+  "licenseNote": "原文由卓晴发布，适用 CC BY-SA 4.0。本站整理仅作阅读索引。",
+  "revisions": [
+    {
+      "version": "站内阅读索引",
+      "timestamp": "2026-12-07",
+      "note": "要点导读，完整版见来源原文",
+      "content": "# 制板与场地核对\n\n- 场地以总则「规则导读」及所属组别的任务细则为准。\n- 制板前核对参赛电路板的下单渠道、顶层覆铜队伍信息和丝印工程文件二维码。嘉立创制作入口由规则原文提供。\n- 本条为阅读索引，随总则原文查看修订。",
+      "kind": "guide"
+    }
+  ],
+  "publishedAt": "2026-11-19",
+  "sourceUpdatedAt": "2026-12-04",
+  "verifiedAt": "2026-12-07",
+  "relatedUrl": "https://mp.weixin.qq.com/s/Jd6Ilq8vf6pXZGHBjldWLg"
+}

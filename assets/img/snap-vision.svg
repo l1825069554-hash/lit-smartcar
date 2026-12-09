@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#090b0e"/>
+  <rect x="110" y="70" width="580" height="360" fill="#0f1114" stroke="#383e48" stroke-width="2"/>
+  <path d="M210 410 L340 150 M590 410 L460 150" stroke="#f2f3f5" stroke-width="4"/>
+  <path d="M275 410 Q380 260 400 150" stroke="#ff5a1f" stroke-width="3" stroke-dasharray="8 6"/>
+  <rect x="330" y="190" width="140" height="80" stroke="#34d399" stroke-width="2" fill="rgba(52,211,153,0.08)"/>
+  <text x="342" y="182" fill="#34d399" font-family="monospace" font-size="12">ROI LOCK // 180 FPS</text>
+  <text x="130" y="104" fill="#9aa0a8" font-family="monospace" font-size="13">MACHINE VISION // GLOBAL SHUTTER + EDGE FIT</text>
+</svg>

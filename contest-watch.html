@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>新赛题与开源追踪 · 洛理电信科协</title>
+  <link rel="icon" href="assets/img/kexie-logo.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/shell.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/contest-watch.css" />
+</head>
+<body data-page="watch">
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-top">
+          <span class="spec-tag spec-tag--orange">05 // DUAL-CHANNEL TELEMETRY WATCH</span>
+          <span class="spec-tag spec-tag--green">
+            <span class="led-dot led-dot--pulse" style="width:6px;height:6px;"></span>
+            <span id="watch-sync-badge">SNAPSHOT SYNC READY</span>
+          </span>
+        </div>
+        <h1 class="page-title">赛题规则与开源项目追踪台</h1>
+        <p class="page-lead">双频道监控全国大学生智能汽车竞赛规则问答（CSDN / 官网）与核心开源软硬件版本发布（GitHub Releases），支持一键切换等宽行号增删对比（Diff）。</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:28px;">
+      <div class="container">
+        <!-- TELEMETRY FILTER & SYNC BAR -->
+        <div class="watch-statusbar">
+          <div class="pill-group" id="watch-channel-pills" role="tablist" aria-label="监控频道">
+            <button type="button" class="filter-pill is-active" data-channel="all">ALL // 全部频道</button>
+            <button type="button" class="filter-pill" data-channel="contest">CONTEST // 赛题规则</button>
+            <button type="button" class="filter-pill" data-channel="opensource">OPENSOURCE // 开源动态</button>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+            <span class="mono" style="font-size:11.5px;color:var(--mute);" id="watch-count-info">LOADING...</span>
+            <button type="button" class="btn btn--sm" id="watch-refresh-btn">刷新已发布快照 ↻</button>
+          </div>
+        </div>
+
+        <!-- SPLIT TELEMETRY CONSOLE -->
+        <div class="watch-layout">
+          <aside class="reticle-card watch-sidebar" aria-label="监控目标列表">
+            <div class="search-box" style="max-width:none;min-width:0;">
+              <input
+                type="search"
+                id="watch-search"
+                class="search-input"
+                placeholder="检索赛题组别、开源库、版本号..."
+                aria-label="检索监控条目"
+              />
+              <span class="search-kbd">/</span>
+            </div>
+            <div class="watch-list" id="watch-list"></div>
+          </aside>
+
+          <section class="reticle-card watch-reader" id="watch-reader" aria-live="polite">
+            <div class="clean-view mono" style="color:var(--mute);">LOADING TELEMETRY SNAPSHOT...</div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="data/site-config.js"></script>
+  <script src="assets/js/shell.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/contest-watch.js"></script>
+</body>
+</html>

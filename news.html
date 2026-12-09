@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>动态与战绩 · 洛理电信科协</title>
+  <link rel="icon" href="assets/img/kexie-logo.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/shell.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="news">
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-top">
+          <span class="spec-tag spec-tag--orange">03 // DISPATCH &amp; HONORS</span>
+          <span class="spec-tag spec-tag--green">CLICK CARDS TO OPEN READER DRAWER</span>
+        </div>
+        <h1 class="page-title">动态播报、竞赛战绩与技术方向</h1>
+        <p class="page-lead">点击任意动态卡片即可呼出右侧「遥测速读抽屉」沉浸阅读完整新规与建队纪要；下方完整收录洛理电信科协第 21 届获奖战绩与第 22 届备赛方向。</p>
+      </div>
+    </section>
+
+    <!-- 01 / NEWS FEED WITH SLIDE-OVER DRAWER -->
+    <section class="section" id="feed">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">01 // DISPATCH LOG</div>
+            <h2 class="section-title">新队动态与第 22 届备赛速递</h2>
+          </div>
+        </div>
+
+        <div class="control-bar">
+          <div class="pill-group" id="news-category-pills" role="tablist" aria-label="动态分类筛选"></div>
+          <span class="mono" style="font-size:12px;color:var(--mute-soft);" id="news-count-label">0 ITEMS</span>
+        </div>
+
+        <div class="grid-2" id="news-feed-grid"></div>
+      </div>
+    </section>
+
+    <div class="ruler-divider" aria-hidden="true">
+      <span>SEC-02</span><div class="ruler-ticks"></div><span>HONORS TELEMETRY // 第21届战绩与新编制</span>
+    </div>
+
+    <!-- 02 / MEDAL DISTRIBUTION + HONORS TABLE -->
+    <section class="section" id="honors">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">02 // VERIFIED RECORD</div>
+            <h2 class="section-title">洛理电信科协战绩仪表与队伍台账</h2>
+            <p class="section-desc">传承第 21 届单季 21 项国省大奖荣耀，2026 新建战队全面向第 22 届新赛题发力。</p>
+          </div>
+          <div class="pill-group" id="honors-season-pills"></div>
+        </div>
+
+        <!-- Animated Medal Distribution Card -->
+        <div class="reticle-card medal-bars-card" id="medal-bars-mount"></div>
+
+        <div class="table-wrap">
+          <table class="data-table" aria-label="竞赛获奖与备赛台账">
+            <thead>
+              <tr>
+                <th>编号</th>
+                <th>代表队 / 单元</th>
+                <th>覆盖赛题方向</th>
+                <th>赛事阶段</th>
+                <th>战绩 / 状态</th>
+                <th>备注说明</th>
+              </tr>
+            </thead>
+            <tbody id="honors-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="ruler-divider" aria-hidden="true">
+      <span>SEC-03</span><div class="ruler-ticks"></div><span>OUTCOMES &amp; ARCHIVE // 路线与资料位</span>
+    </div>
+
+    <!-- 03 / OUTCOMES -->
+    <section class="section" id="outcomes">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">03 // TRAINING &amp; RESEARCH</div>
+            <h2 class="section-title">三阶实战进阶与六大核心技术方向</h2>
+            <p class="section-desc">在这里，亲手造一辆自己的智能车——从第一块嘉立创打样板到国赛无裁判自助完赛。</p>
+          </div>
+        </div>
+
+        <div class="grid-3" id="beginner-steps-grid" style="margin-bottom:32px;"></div>
+        <div class="grid-3" id="directions-grid" style="margin-bottom:44px;"></div>
+
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">04 // ARCHIVE SLOTS &amp; MEDIA</div>
+            <h2 class="section-title">文档归档槽位与官方频道</h2>
+          </div>
+        </div>
+
+        <div class="grid-2" id="reports-grid" style="margin-bottom:28px;"></div>
+        <div class="grid-3" id="videos-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SLIDE-OVER TELEMETRY READER DRAWER -->
+  <div class="drawer-backdrop" id="news-drawer" role="dialog" aria-modal="true" aria-label="详情速读抽屉">
+    <div class="drawer-panel">
+      <div id="drawer-content"></div>
+      <div style="padding-top:16px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:12px;">
+        <button type="button" class="btn btn--sm" id="drawer-close-btn">ESC // 收起抽屉</button>
+        <div id="drawer-cta-slot"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="data/site-config.js"></script>
+  <script src="data/news-data.js"></script>
+  <script src="assets/js/shell.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/news.js"></script>
+</body>
+</html>

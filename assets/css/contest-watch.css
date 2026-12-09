@@ -1,0 +1,306 @@
+/* ==========================================================================
+   Contest & Open-Source Telemetry Watch Console + Line-Numbered Diff View
+   ========================================================================== */
+
+.watch-statusbar {
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.watch-layout {
+  display: grid;
+  grid-template-columns: 330px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+/* Left Catalog Sidebar */
+.watch-sidebar {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: calc(100vh - 110px);
+  position: sticky;
+  top: 82px;
+}
+
+.watch-list {
+  overflow-y: auto;
+  display: grid;
+  gap: 6px;
+  padding-right: 2px;
+}
+
+.watch-item {
+  width: 100%;
+  text-align: left;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xs);
+  background: var(--panel-inset);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.watch-item:hover {
+  border-color: var(--border-hi);
+  background: var(--panel-hi);
+}
+
+.watch-item.is-active {
+  border-color: var(--signal-orange);
+  background: rgba(255, 90, 31, 0.08);
+}
+
+.watch-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--mute-soft);
+  margin-bottom: 5px;
+}
+
+.watch-item-title {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.38;
+  margin-bottom: 5px;
+}
+
+.watch-item-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--mute);
+}
+
+/* Right Reader & Diff Pane */
+.watch-reader {
+  overflow: hidden;
+}
+
+.reader-head {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+  background: var(--panel-inset);
+}
+
+.reader-toolbar {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.mode-tabs {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--border-hi);
+  border-radius: var(--radius-xs);
+  background: var(--bg);
+  gap: 4px;
+}
+
+.mode-tab {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 2px;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--mute);
+  cursor: pointer;
+}
+
+.mode-tab.is-active {
+  background: var(--signal-orange);
+  color: #0c0d0f;
+  font-weight: 700;
+}
+
+.rev-select {
+  padding: 6px 10px;
+  border: 1px solid var(--border-hi);
+  border-radius: var(--radius-xs);
+  background: var(--panel);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink);
+}
+
+.diff-summary-bar {
+  padding: 9px 24px;
+  border-bottom: 1px solid var(--border);
+  background: #0e1014;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.diff-stat-add {
+  color: var(--scope-green);
+  font-weight: 700;
+}
+
+.diff-stat-del {
+  color: var(--alert-red);
+  font-weight: 700;
+}
+
+/* Clean Formatted Reader View */
+.clean-view {
+  padding: 24px 28px;
+  font-size: 14.5px;
+  line-height: 1.78;
+  color: var(--ink-dim);
+}
+
+.clean-line {
+  margin: 0 0 10px;
+}
+
+.clean-h {
+  margin: 20px 0 10px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+}
+
+.clean-h:first-child {
+  margin-top: 0;
+}
+
+.clean-bullet {
+  margin: 0 0 6px;
+  padding-left: 14px;
+  position: relative;
+}
+
+.clean-bullet::before {
+  content: "▪";
+  position: absolute;
+  left: 0;
+  color: var(--signal-orange);
+}
+
+/* Monospace Line-Numbered Diff Table */
+.diff-view {
+  overflow-x: auto;
+  background: #090b0e;
+}
+
+.diff-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 12.5px;
+  line-height: 1.62;
+}
+
+.diff-ln {
+  width: 46px;
+  min-width: 46px;
+  padding: 2px 10px;
+  text-align: right;
+  color: var(--mute-soft);
+  background: #0d0f13;
+  border-right: 1px solid var(--border);
+  user-select: none;
+}
+
+.diff-sign {
+  width: 26px;
+  min-width: 26px;
+  text-align: center;
+  user-select: none;
+  font-weight: 700;
+}
+
+.diff-code {
+  padding: 2px 14px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--ink-dim);
+}
+
+.diff-row--add .diff-sign,
+.diff-row--add .diff-code {
+  background: rgba(52, 211, 153, 0.11);
+  color: #d1fae5;
+}
+
+.diff-row--add .diff-sign {
+  color: var(--scope-green);
+}
+
+.diff-row--add .diff-ln {
+  background: rgba(52, 211, 153, 0.16);
+  color: var(--scope-green);
+}
+
+.diff-row--del .diff-sign,
+.diff-row--del .diff-code {
+  background: rgba(239, 68, 68, 0.12);
+  color: #fee2e2;
+}
+
+.diff-row--del .diff-sign {
+  color: var(--alert-red);
+}
+
+.diff-row--del .diff-ln {
+  background: rgba(239, 68, 68, 0.17);
+  color: var(--alert-red);
+}
+
+.reader-foot {
+  padding: 14px 24px;
+  border-top: 1px solid var(--border);
+  background: var(--panel-inset);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--mute-soft);
+}
+
+@media (max-width: 960px) {
+  .watch-layout {
+    grid-template-columns: 1fr;
+  }
+  .watch-sidebar {
+    position: static;
+    max-height: 340px;
+  }
+  .clean-view {
+    padding: 18px;
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "oss-webserial-scope",
+  "channel": "opensource",
+  "group": "调车工具链生态",
+  "adapter": "gitee-release",
+  "title": "逐飞助手 & 智能车高速 WiFi 图传 / 虚拟示波器上位机版本追踪",
+  "sourceUrl": "https://gitee.com/seekfree",
+  "licenseNote": "智能车常用调参示波与图传上位机更新记录",
+  "revisions": [
+    {
+      "version": "v2.6.0",
+      "timestamp": "2026-11-26 19:40",
+      "note": "新增边线点集叠加绘制与多通道 CSV 离线回放定位",
+      "content": "# 逐飞助手（SeekFree Assistant）v2.6.0\n\n## 新增特性\n- 支持高速 WiFi SPI 模块实时回传灰度原图的同时，在画面上叠加渲染左/右赛道爬线数组与电磁门预测靶心坐标。\n- 虚拟示波器新增双游标时间差（Δt）与超调峰值自动测量，整定速度环与角度环 PID 更直观。\n- 支持将整圈跑车遥测数据一键录制并按帧单步回放，精准复盘出界瞬间传感器跳变原因。"
+    },
+    {
+      "version": "v2.3.0",
+      "timestamp": "2026-05-10 14:15",
+      "note": "基础串口助手与无线图像查看版",
+      "content": "# 逐飞助手（SeekFree Assistant）v2.3.0\n\n## 基础特性\n- 集成高速串口收发、8 通道浮点虚拟示波器与摄像头灰度/二值化图像实时显示窗口。"
+    }
+  ]
+}

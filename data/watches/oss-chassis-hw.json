@@ -1,0 +1,23 @@
+{
+  "id": "oss-chassis-hw",
+  "channel": "opensource",
+  "group": "开源硬件与GCC移植",
+  "adapter": "github-release",
+  "title": "智能车 VSCode + GCC 工具链移植与第 22 届不限压保护板参考设计",
+  "sourceUrl": "https://github.com/hilookas/SeekFree_RT1064_Library_GCC_Porting",
+  "licenseNote": "社区开源移植工程与第 22 届硬件保护拓扑参考",
+  "revisions": [
+    {
+      "version": "v2.0-S22",
+      "timestamp": "2026-11-29 21:10",
+      "note": "新增适配第 22 届不限压规则的宽输入热插拔缓启动与过流保护参考拓扑",
+      "content": "# 开源工具链与第 22 届供电保护参考 v2.0-S22\n\n## 工具链现代化\n- 支持使用 VSCode + ARM-GCC + CMake + Ninja 极速编译 RT1064 智能车工程，全量编译耗时从 Keil 的 38 秒缩短至 3.2 秒，完美配合 Clangd 代码补全。\n\n## 第 22 届不限压供电保护参考要点\n- 针对 22 届取消电池电压限制及开放涵道负压的新规，新增 3S–6S (11V–25.2V) 高边理想二极管防反接 + 浪涌软启动（Inrush Current Limit）电路参考。\n- 增加母线分流器硬件比较器锁存关断电路，短路 5us 内硬件切断栅极驱动，满足大赛安全保护强制要求。"
+    },
+    {
+      "version": "v1.4-S21",
+      "timestamp": "2026-04-18 16:00",
+      "note": "RT1064 GCC 初始移植工程",
+      "content": "# 开源工具链参考 v1.4-S21\n\n## 工具链现代化\n- 完成逐飞 RT1064 库向 Makefile / CMake + GCC 编译链的基础迁移，支持 CMSIS-DAP 在线烧录。\n\n## 供电参考\n- 默认面向常规 2S / 3S 标准锂电池输入设计常规 PMOS 防反接电路。"
+    }
+  ]
+}

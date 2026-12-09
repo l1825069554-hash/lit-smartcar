@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>关于战队与细分小组实验舱 · 洛理电信科协</title>
+  <link rel="icon" href="assets/img/kexie-logo.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/shell.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="about">
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-top">
+          <span class="spec-tag spec-tag--orange">02 // SQUAD, SUB-GROUPS &amp; ARCHITECTURE</span>
+          <span class="spec-tag" id="about-org-tag">LIT · SMART MOBILITY</span>
+        </div>
+        <h1 class="page-title" id="about-title">关于战队与细分竞赛小组</h1>
+        <p class="page-lead" id="about-lead"></p>
+      </div>
+    </section>
+
+    <!-- ==================== 01 / SUB-GROUP DYNAMICS LAB (60FPS SIMULATOR) ==================== -->
+    <section class="section" id="group-lab">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <small class="section-eyebrow">01 // SUB-GROUP DYNAMICS LAB</small>
+            <h2 class="section-title">第 22 届细分竞赛小组 · 实时动力学实验舱</h2>
+            <p class="section-desc">点选下方任意细分参赛小组，左侧将展开该小组的硬件/算法编制档案，右侧 60FPS 仿真台同步切换至该组典型动力学工况。</p>
+          </div>
+          <span class="sec-watermark" aria-hidden="true">01</span>
+        </div>
+
+        <div class="group-chips" id="subgroup-chips" role="tablist" aria-label="细分竞赛小组选择"></div>
+
+        <div class="subgroup-lab-shell">
+          <!-- Left: Sub-Group Engineering Dossier -->
+          <div class="reticle-card card-pad" id="subgroup-dossier" aria-live="polite"></div>
+
+          <!-- Right: 60FPS Closed-Loop PID + EM-Gate + EDF Simulator -->
+          <div class="reticle-card sim-console" aria-label="小组专属 60FPS 闭环动力学仿真台">
+            <div class="sim-topbar">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <span class="led-dot led-dot--pulse"></span>
+                <span class="mono" style="font-size:11px;color:var(--ink);" id="sim-group-label">穿针引线组 // EM-GATE</span>
+              </div>
+              <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                <button type="button" class="sim-preset-btn" data-sim-preset="stable">稳健基线</button>
+                <button type="button" class="sim-preset-btn" data-sim-preset="turbo">负压极速</button>
+                <button type="button" class="sim-preset-btn" data-sim-preset="oscillate">Kd失稳演示</button>
+              </div>
+            </div>
+
+            <canvas id="sim-canvas" class="sim-canvas" width="540" height="300"></canvas>
+
+            <div class="sim-readouts">
+              <div class="sim-readout-cell">
+                <span>SPEED</span>
+                <strong id="tele-spd">3.50 m/s</strong>
+              </div>
+              <div class="sim-readout-cell">
+                <span>LAT_ERR</span>
+                <strong id="tele-err">0.0 mm</strong>
+              </div>
+              <div class="sim-readout-cell">
+                <span>LAP_TIME</span>
+                <strong id="tele-lap">TIMING...</strong>
+              </div>
+              <div class="sim-readout-cell">
+                <span>DYNAMICS</span>
+                <strong id="tele-state">GRIP NOMINAL</strong>
+              </div>
+            </div>
+
+            <div class="sim-sliders">
+              <label class="sim-slider-row">
+                <span class="mono">Kp 比例刚度 <strong id="sim-kp-val">1.55</strong></span>
+                <input type="range" id="sim-kp" min="0.4" max="3.2" step="0.05" value="1.55" />
+              </label>
+              <label class="sim-slider-row">
+                <span class="mono">Kd 微分阻尼 <strong id="sim-kd-val">1.00</strong></span>
+                <input type="range" id="sim-kd" min="0" max="2.4" step="0.05" value="1.00" />
+              </label>
+              <label class="sim-slider-row">
+                <span class="mono">目标车速 <strong id="sim-spd-val">3.5 m/s</strong></span>
+                <input type="range" id="sim-spd" min="1.8" max="5.2" step="0.1" value="3.5" />
+              </label>
+            </div>
+
+            <div class="sim-actions-row">
+              <button type="button" class="done-toggle" id="sim-edf-btn" aria-pressed="false">
+                <span class="done-led"></span>
+                <span data-edf-text>涵道负压 OFF</span>
+              </button>
+              <button type="button" class="filter-pill" id="sim-disturb-btn" style="border-color:var(--signal-orange-line);color:var(--signal-orange-hi);">
+                ⚡ 注入侧向跨障冲击
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ruler-divider" aria-hidden="true">
+      <span>SEC-02</span><div class="ruler-ticks"></div><span>CHASSIS X-RAY // 五维硬件解剖台</span>
+    </div>
+
+    <!-- ==================== 02 / INTERACTIVE 5-NODE X-RAY BENCH ==================== -->
+    <section class="section" id="xray-bench">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <small class="section-eyebrow">02 // INTERACTIVE HARDWARE X-RAY</small>
+            <h2 class="section-title">整车五维硬件解剖台</h2>
+            <p class="section-desc">点击线框图上的任意硬件节点（01–05），透视芯片选型与第 22 届制板新规突破点。</p>
+          </div>
+          <span class="sec-watermark" aria-hidden="true">02</span>
+        </div>
+
+        <div class="xray-layout">
+          <div class="reticle-card xray-stage">
+            <div class="sim-topbar">
+              <span class="mono" style="font-size:11px;color:var(--mute);">CHASSIS TOPOLOGY // CLICK HOTSPOTS TO INSPECT</span>
+              <span class="spec-tag spec-tag--green">S22 COMPLIANT</span>
+            </div>
+
+            <svg class="xray-svg" viewBox="0 0 680 400" fill="none" id="xray-svg" aria-label="智能车五维结构透视图">
+              <g stroke="rgba(255,255,255,0.035)" stroke-width="1">
+                <path d="M0 80h680M0 160h680M0 240h680M0 320h680"/>
+                <path d="M136 0v400M272 0v400M408 0v400M544 0v400"/>
+              </g>
+              <rect x="180" y="95" width="330" height="210" rx="22" fill="#101318" stroke="#383e48" stroke-width="2"/>
+              <rect x="132" y="72" width="68" height="32" rx="6" fill="#181c22" stroke="#9aa0a8" stroke-width="1.8"/>
+              <rect x="132" y="296" width="68" height="32" rx="6" fill="#181c22" stroke="#9aa0a8" stroke-width="1.8"/>
+              <rect x="488" y="72" width="76" height="36" rx="6" fill="#181c22" stroke="#ff5a1f" stroke-width="2"/>
+              <rect x="488" y="292" width="76" height="36" rx="6" fill="#181c22" stroke="#ff5a1f" stroke-width="2"/>
+              <path d="M90 120v160" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>
+              <path d="M90 200h90" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4"/>
+              <rect x="225" y="135" width="175" height="130" rx="6" fill="#151920" stroke="#34d399" stroke-width="1.5"/>
+              <circle cx="465" cy="200" r="42" fill="#0c0e12" stroke="#ff5a1f" stroke-width="2" stroke-dasharray="6 4"/>
+              <circle cx="465" cy="200" r="16" fill="rgba(255,90,31,0.2)" stroke="#ff5a1f" stroke-width="1.6"/>
+              <text x="441" y="258" fill="#9aa0a8" font-family="monospace" font-size="10">EDF FAN</text>
+              <g class="xray-traces" stroke="#ff5a1f" stroke-width="1.8" stroke-dasharray="6 5" opacity="0.75">
+                <path d="M145 120 L340 175"/>
+                <path d="M340 175 L545 215"/>
+                <path d="M340 310 L340 175"/>
+                <path d="M235 265 L340 175"/>
+              </g>
+              <g id="xray-nodes-layer"></g>
+            </svg>
+
+            <div class="pill-group" id="xray-pills" style="padding:12px 16px;border-top:1px solid var(--border);"></div>
+          </div>
+
+          <div class="reticle-card card-pad" id="xray-detail-panel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ruler-divider" aria-hidden="true">
+      <span>SEC-03</span><div class="ruler-ticks"></div><span>HERITAGE &amp; TIMELINE // 传承与新建队</span>
+    </div>
+
+    <!-- ==================== 03 / HISTORY ==================== -->
+    <section class="section" id="history">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <small class="section-eyebrow">03 // LIT ELECTRONICS HERITAGE</small>
+            <h2 class="section-title">电信科协积淀与 2026 新战队启航</h2>
+          </div>
+          <span class="sec-watermark" aria-hidden="true">03</span>
+        </div>
+        <div class="timeline" id="about-timeline"></div>
+      </div>
+    </section>
+
+    <div class="ruler-divider" aria-hidden="true">
+      <span>SEC-04</span><div class="ruler-ticks"></div><span>BLUEPRINTS &amp; CONTACT // 图谱与联络</span>
+    </div>
+
+    <!-- ==================== 04 / GALLERY & CONTACT ==================== -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <small class="section-eyebrow">04 // SCHEMATIC SNAPSHOTS</small>
+            <h2 class="section-title">赛道动力学与硬件拓扑图谱</h2>
+          </div>
+          <span class="sec-watermark" aria-hidden="true">04</span>
+        </div>
+        <div class="grid-3" id="about-gallery-grid" style="margin-bottom:36px;"></div>
+
+        <div class="grid-2" id="about-contact-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="data/site-config.js"></script>
+  <script src="data/about-data.js"></script>
+  <script src="assets/js/shell.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/sim-engine.js"></script>
+  <script src="assets/js/about.js"></script>
+</body>
+</html>

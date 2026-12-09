@@ -1,0 +1,65 @@
+{
+  "syncedAt": "2026-12-06 18:15 UTC+8",
+  "items": [
+    {
+      "id": "rule-general",
+      "channel": "contest",
+      "group": "竞赛总则",
+      "adapter": "csdn",
+      "title": "第二十二届全国大学生智能汽车竞赛比赛规则",
+      "updatedAt": "2026-12-07",
+      "latestVersion": "站内阅读索引",
+      "revisionsCount": 1
+    },
+    {
+      "id": "qa-general",
+      "channel": "contest",
+      "group": "竞赛答疑",
+      "adapter": "csdn",
+      "title": "第 22 届全国大学生智能汽车竞赛提问与回答（总入口）",
+      "updatedAt": "2026-12-07",
+      "latestVersion": "站内阅读索引",
+      "revisionsCount": 1
+    },
+    {
+      "id": "rule-offroad",
+      "channel": "contest",
+      "group": "制板与场地",
+      "adapter": "csdn",
+      "title": "制板与场地 · 规则导读",
+      "updatedAt": "2026-12-07",
+      "latestVersion": "站内阅读索引",
+      "revisionsCount": 1
+    },
+    {
+      "id": "oss-zf-driver",
+      "channel": "opensource",
+      "group": "逐飞科技开源库",
+      "adapter": "gitee-release",
+      "title": "SeekFree 逐飞科技 TC264 / TC377 / RT1064 / STC32G 官方开源底层库动态",
+      "updatedAt": "2026-12-01",
+      "latestVersion": "S22-SDK v3.4",
+      "revisionsCount": 2
+    },
+    {
+      "id": "oss-webserial-scope",
+      "channel": "opensource",
+      "group": "调车工具链生态",
+      "adapter": "gitee-release",
+      "title": "逐飞助手 & 智能车高速 WiFi 图传 / 虚拟示波器上位机版本追踪",
+      "updatedAt": "2026-11-26",
+      "latestVersion": "v2.6.0",
+      "revisionsCount": 2
+    },
+    {
+      "id": "oss-chassis-hw",
+      "channel": "opensource",
+      "group": "开源硬件与GCC移植",
+      "adapter": "github-release",
+      "title": "智能车 VSCode + GCC 工具链移植与第 22 届不限压保护板参考设计",
+      "updatedAt": "2026-11-29",
+      "latestVersion": "v2.0-S22",
+      "revisionsCount": 2
+    }
+  ]
+}

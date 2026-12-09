@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#090b0e"/>
+  <rect x="70" y="80" width="660" height="310" rx="6" fill="#131518" stroke="#262a31" stroke-width="2"/>
+  <path d="M90 260 Q140 130 190 260 T290 260 T390 260 T490 260 T590 260 T690 260" stroke="#34d399" stroke-width="2.5"/>
+  <path d="M90 290 L180 290 L210 180 L340 180 L370 290 L520 290 L550 180 L690 180" stroke="#ff5a1f" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="96" y="122" fill="#34d399" font-family="monospace" font-size="13">CH1: PWM DUTY 78.4% // 20.0 kHz</text>
+  <text x="96" y="144" fill="#ff5a1f" font-family="monospace" font-size="13">CH2: GYRO Z-AXIS PID LOOP 1000 Hz</text>
+  <text x="70" y="438" fill="#9aa0a8" font-family="monospace" font-size="13">WORKBENCH // OSCILLOSCOPE &amp; SOLDERING STATION</text>
+</svg>

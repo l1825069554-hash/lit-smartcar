@@ -1,0 +1,21 @@
+{
+  "id": "qa-general",
+  "channel": "contest",
+  "group": "竞赛答疑",
+  "adapter": "csdn",
+  "title": "第 22 届全国大学生智能汽车竞赛提问与回答（总入口）",
+  "sourceUrl": "https://blog.csdn.net/zhuoqingjoking97298/article/details/171038777",
+  "licenseNote": "原文由卓晴发布，适用 CC BY-SA 4.0。本站整理仅作阅读索引。",
+  "revisions": [
+    {
+      "version": "站内阅读索引",
+      "timestamp": "2026-12-07",
+      "note": "要点导读，完整版见来源原文",
+      "content": "# 答疑入口阅读提示\n\n用原文表格进入所属组别的答疑，包括穿针引线、曲径通幽、金鸡独立和鲤跃龙门。跨组问题可查看「比赛一般问题」。",
+      "kind": "guide"
+    }
+  ],
+  "publishedAt": "2026-11-19",
+  "sourceUpdatedAt": "2026-12-03",
+  "verifiedAt": "2026-12-07"
+}

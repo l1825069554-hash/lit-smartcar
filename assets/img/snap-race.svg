@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0b0d10"/>
+  <g stroke="rgba(255,255,255,0.03)" stroke-width="1">
+    <path d="M0 100h800M0 200h800M0 300h800M0 400h800"/>
+    <path d="M160 0v500M320 0v500M480 0v500M640 0v500"/>
+  </g>
+  <path d="M90 380C170 160 330 140 410 260S620 390 710 150" stroke="#1d2129" stroke-width="38" stroke-linecap="round"/>
+  <path d="M90 380C170 160 330 140 410 260S620 390 710 150" stroke="#ff5a1f" stroke-width="2.5" stroke-dasharray="10 8"/>
+  <line x1="392" y1="234" x2="428" y2="286" stroke="#34d399" stroke-width="3.5"/>
+  <circle cx="392" cy="234" r="5" fill="#34d399"/>
+  <circle cx="428" cy="286" r="5" fill="#34d399"/>
+  <rect x="36" y="32" width="268" height="56" rx="6" fill="#14171c" stroke="#252932"/>
+  <text x="52" y="55" fill="#ff5a1f" font-family="monospace" font-size="12.5">S22 KINEMATIC MODEL // EM-GATE</text>
+  <text x="52" y="74" fill="#949ba4" font-family="monospace" font-size="11.5">2026 PRE-RESEARCH SCHEMATIC</text>
+</svg>

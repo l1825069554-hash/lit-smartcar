@@ -1,0 +1,73 @@
+{
+  "description": "第 22 届全国大学生智能汽车竞赛规则（卓晴 CSDN）与逐飞/开源生态双轨监控源",
+  "sources": [
+    {
+      "id": "rule-general",
+      "channel": "contest",
+      "group": "竞赛总则",
+      "adapter": "csdn",
+      "title": "第二十二届全国大学生智能汽车竞赛比赛规则",
+      "url": "https://blog.csdn.net/zhuoqingjoking97298/article/details/171017946",
+      "enabled": true,
+      "publishedAt": "2026-11-19",
+      "sourceUpdatedAt": "2026-12-04",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "qa-general",
+      "channel": "contest",
+      "group": "竞赛答疑",
+      "adapter": "csdn",
+      "title": "第 22 届全国大学生智能汽车竞赛提问与回答（总入口）",
+      "url": "https://blog.csdn.net/zhuoqingjoking97298/article/details/171038777",
+      "enabled": true,
+      "publishedAt": "2026-11-19",
+      "sourceUpdatedAt": "2026-12-03",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "rule-offroad",
+      "channel": "contest",
+      "group": "制板与场地",
+      "adapter": "csdn",
+      "title": "制板与场地 · 规则导读",
+      "url": "https://blog.csdn.net/zhuoqingjoking97298/article/details/171017946",
+      "enabled": true,
+      "publishedAt": "2026-11-19",
+      "sourceUpdatedAt": "2026-12-04",
+      "verifiedAt": "2026-12-07",
+      "monitor": false,
+      "relatedUrl": "https://mp.weixin.qq.com/s/Jd6Ilq8vf6pXZGHBjldWLg"
+    },
+    {
+      "id": "oss-zf-driver",
+      "channel": "opensource",
+      "group": "逐飞科技开源库",
+      "adapter": "gitee-release",
+      "repo": "seekfree/TC264_Library",
+      "title": "SeekFree 逐飞科技 TC264 / TC377 / RT1064 / STC32G 官方开源底层库动态",
+      "url": "https://gitee.com/seekfree",
+      "enabled": true
+    },
+    {
+      "id": "oss-webserial-scope",
+      "channel": "opensource",
+      "group": "调车工具链生态",
+      "adapter": "gitee-release",
+      "repo": "seekfree/seekfree_assistant",
+      "title": "逐飞助手 & 智能车高速 WiFi 图传 / 虚拟示波器上位机版本追踪",
+      "url": "https://gitee.com/seekfree",
+      "enabled": true
+    },
+    {
+      "id": "oss-chassis-hw",
+      "channel": "opensource",
+      "group": "开源硬件与GCC移植",
+      "adapter": "github-release",
+      "repo": "hilookas/SeekFree_RT1064_Library_GCC_Porting",
+      "title": "智能车 VSCode + GCC 工具链移植与第 22 届不限压保护板参考设计",
+      "url": "https://github.com/hilookas/SeekFree_RT1064_Library_GCC_Porting",
+      "enabled": true
+    }
+  ]
+}

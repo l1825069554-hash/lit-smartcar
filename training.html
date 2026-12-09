@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>实训闯关 · 洛理电信科协</title>
+  <link rel="icon" href="assets/img/kexie-logo.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/shell.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="training">
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-top">
+          <span class="spec-tag spec-tag--orange" id="train-banner-code">04 // SKILL TOPOLOGY &amp; TRAINING</span>
+          <span class="spec-tag spec-tag--green">
+            <span class="led-dot led-dot--pulse" style="width:6px;height:6px;"></span>
+            <span id="train-banner-status">ACTIVE</span>
+          </span>
+        </div>
+        <h1 class="page-title">软硬件五阶造车实训闯关台</h1>
+        <p class="page-lead" id="train-banner-note"></p>
+      </div>
+    </section>
+
+    <section class="section" id="beginner-route" aria-labelledby="beginner-title">
+      <div class="container">
+        <h2 class="section-title" id="beginner-title">零基础入门路线</h2>
+        <p class="page-lead">从点灯到第一次循迹。每关完成练习并留下验收记录，再进入下一关。</p>
+        <ol class="beginner-lessons">
+          <li><details open>
+            <summary>点亮第一颗 LED</summary>
+            <dl>
+              <dt>怎么做</dt><dd>打开手头开发板的 GPIO 例程，按板卡资料确认 LED 引脚和有效电平。用定时或延时交替输出高低电平。</dd>
+              <dt>练习</dt><dd>让 LED 每 500 ms 翻转一次，再改成每 250 ms 翻转。</dd>
+              <dt>验收</dt><dd>提交引脚和有效电平说明，录下两种闪烁频率，断电重启后仍能运行。</dd>
+            </dl>
+          </details></li>
+          <li><details>
+            <summary>读一次传感器</summary>
+            <dl>
+              <dt>怎么做</dt><dd>从板卡例程打开 ADC 或 I²C 采集，通过串口定时输出带单位的读数。保留原始值，并另输出滑动平均值。</dd>
+              <dt>练习</dt><dd>用一只电位器或距离传感器，记录两个稳定状态和中间变化。</dd>
+              <dt>验收</dt><dd>交一段带时间与单位的日志，能从原始值和滤波值看出同一次变化。</dd>
+            </dl>
+          </details></li>
+          <li><details>
+            <summary>让电机按指令转动</summary>
+            <dl>
+              <dt>怎么做</dt><dd>按驱动板资料确认 PWM、方向和使能引脚。先架空车轮，用限流电源，从低占空比起步。</dd>
+              <dt>练习</dt><dd>分别输入两个非零占空比，再回到 0%，记录旋转方向和是否停稳。</dd>
+              <dt>验收</dt><dd>能按指令启动、变速、停止，并能说明掉线时程序如何关闭输出。</dd>
+            </dl>
+          </details></li>
+          <li><details>
+            <summary>做出速度闭环</summary>
+            <dl>
+              <dt>怎么做</dt><dd>用固定周期读编码器，按每转计数换算转速。先用比例控制，再逐步加入积分，并限制输出范围。</dd>
+              <dt>练习</dt><dd>给两个不同的目标转速，保存目标、实测和 PWM 的阶跃曲线。</dd>
+              <dt>验收</dt><dd>两条曲线包含起步和稳定段，能指出超调和稳态误差，并解释一次调参效果。</dd>
+            </dl>
+          </details></li>
+          <li><details>
+            <summary>完成一次低速循迹</summary>
+            <dl>
+              <dt>怎么做</dt><dd>先记录赛道中心和两侧的传感器读数，确认偏差正负与转向方向一致。用低速在短直道和缓弯验证。</dd>
+              <dt>练习</dt><dd>跑三次同一段路线，记录出界、失线停车和改动。</dd>
+              <dt>验收</dt><dd>连续三次通过短路线，人工遮挡传感器时能按预设策略停车，附测试视频和参数。</dd>
+            </dl>
+          </details></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:32px;">
+      <div class="container">
+        <!-- INTERACTIVE 5-STAGE SKILL UNLOCK TOPOLOGY -->
+        <div class="mono" style="font-size:11px;color:var(--mute-soft);margin-bottom:8px;">
+          SKILL UNLOCK TOPOLOGY // 点击任意闯关阶段即可定向筛选对应课程（打卡实时充能）
+        </div>
+        <div class="skill-tree-bar" id="skill-topology" role="tablist" aria-label="五阶造车技能树"></div>
+
+        <!-- HARDWARE TOGGLE + 20-SEGMENT LEVEL METER -->
+        <div class="reticle-card telemetry-console">
+          <div>
+            <div class="mono" style="font-size:11px;color:var(--mute-soft);margin-bottom:8px;">CHANNEL SELECTOR // 实训通道拨杆</div>
+            <div class="track-switch" role="tablist" aria-label="路线切换">
+              <button type="button" class="track-btn is-active" data-track="all">
+                <span class="mono" style="font-size:11px;color:var(--signal-orange);">ALL</span>
+                <span>全部课程</span>
+              </button>
+              <button type="button" class="track-btn" data-track="software">
+                <span class="mono" style="font-size:11px;color:var(--signal-orange);">CH-A</span>
+                <span>软件路线</span>
+              </button>
+              <button type="button" class="track-btn" data-track="hardware">
+                <span class="mono" style="font-size:11px;color:var(--signal-orange);">CH-B</span>
+                <span>硬件路线</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="meter-panel">
+            <div class="meter-head">
+              <span style="color:var(--mute);">LOCAL PROGRESS // 本地已学电平</span>
+              <div>
+                <span id="meter-stats" style="color:var(--scope-green);font-weight:700;">0 / 24 (0%)</span>
+                <button type="button" id="reset-progress-btn" class="filter-pill" style="margin-left:10px;padding:2px 8px;font-size:11px;">重置</button>
+              </div>
+            </div>
+            <div class="level-meter" id="level-meter" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <!-- CATEGORY PILLS + LIVE SEARCH -->
+        <div class="control-bar">
+          <div class="pill-group" id="train-cat-pills"></div>
+
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;flex:1;justify-content:flex-end;">
+            <button type="button" class="filter-pill" id="unread-only-btn">仅看未学</button>
+            <div class="search-box">
+              <input
+                type="search"
+                id="train-search"
+                class="search-input"
+                placeholder="搜索外设、PID、PCB、示波器..."
+                aria-label="搜索培训资源"
+              />
+              <span class="search-kbd">/</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mono" style="font-size:12px;color:var(--mute-soft);margin-bottom:14px;" id="train-result-meta"></div>
+
+        <!-- CARDS GRID -->
+        <div class="grid-3" id="train-cards-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="data/site-config.js"></script>
+  <script src="data/training-data.js"></script>
+  <script src="assets/js/shell.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/training.js"></script>
+</body>
+</html>

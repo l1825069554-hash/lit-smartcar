@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>工程手册 Wiki · 洛理电信科协</title>
+  <link rel="icon" href="../assets/img/kexie-logo.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/shell.css" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="wiki.css" />
+</head>
+<body data-page="wiki" data-wiki-view="home">
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-top">
+          <span class="spec-tag spec-tag--orange" id="wiki-banner-code">06 // TECHNICAL MANUAL</span>
+          <span class="spec-tag spec-tag--green">OPEN HANDBOOK</span>
+        </div>
+        <h1 class="page-title">协会工程操作手册（SOP Wiki）</h1>
+        <p class="page-lead" id="wiki-banner-summary"></p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:36px;">
+      <div class="container">
+        <!-- RECRUITMENT STATUS BANNER -->
+        <div class="reticle-card wiki-banner">
+          <div>
+            <div class="mono" style="font-size:11px;color:var(--scope-green);margin-bottom:4px;">RECRUITMENT &amp; LAB STATUS</div>
+            <strong style="font-size:16px;" id="wiki-status-text">加载中...</strong>
+          </div>
+          <a class="btn btn--sm btn--primary" href="page.html?doc=recruitment-status">查阅招新日程与 FAQ →</a>
+        </div>
+
+        <!-- 3-COLUMN KNOWLEDGE MAP -->
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">KNOWLEDGE MAP</div>
+            <h2 class="section-title">三大规范模块索引</h2>
+          </div>
+        </div>
+        <div class="grid-3" id="wiki-groups-grid" style="margin-bottom:48px;"></div>
+
+        <!-- RECENT UPDATES -->
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">CHANGELOG</div>
+            <h2 class="section-title">手册最近修订记录</h2>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" aria-label="手册更新记录">
+            <thead>
+              <tr>
+                <th>修订日期</th>
+                <th>文档编号与标题</th>
+                <th>变更说明</th>
+              </tr>
+            </thead>
+            <tbody id="wiki-updates-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../data/site-config.js"></script>
+  <script src="../data/wiki-data.js"></script>
+  <script src="../assets/js/shell.js"></script>
+  <script src="../assets/js/fx.js"></script>
+  <script src="../assets/js/wiki.js"></script>
+</body>
+</html>

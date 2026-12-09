@@ -1,0 +1,21 @@
+{
+  "id": "rule-general",
+  "channel": "contest",
+  "group": "竞赛总则",
+  "adapter": "csdn",
+  "title": "第二十二届全国大学生智能汽车竞赛比赛规则",
+  "sourceUrl": "https://blog.csdn.net/zhuoqingjoking97298/article/details/171017946",
+  "licenseNote": "原文由卓晴发布，适用 CC BY-SA 4.0。本站整理仅作阅读索引。",
+  "revisions": [
+    {
+      "version": "站内阅读索引",
+      "timestamp": "2026-12-07",
+      "note": "要点导读，完整版见来源原文",
+      "content": "# 竞赛总则阅读提示\n\n先读原文「规则导读」，再进入所属组别的任务细则。总则包含场地、队员资格、器材限制、电池保护、制板、比赛流程和成绩评定。",
+      "kind": "guide"
+    }
+  ],
+  "publishedAt": "2026-11-19",
+  "sourceUpdatedAt": "2026-12-04",
+  "verifiedAt": "2026-12-07"
+}

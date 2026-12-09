@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>洛理电信科协 · 智能汽车科创战队</title>
+  <meta name="description" content="洛阳理工学院电子信息学院智能汽车科创战队：在这里，亲手造一辆自己的智能车。" />
+  <link rel="icon" href="assets/img/kexie-logo.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/shell.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <!-- ==================== QUIET F1 INSTRUMENT HERO ==================== -->
+    <section class="hero" id="top">
+      <canvas id="hero-track-canvas" class="hero-track-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-start-row">
+            <div class="start-lights" id="start-lights" aria-hidden="true">
+              <span class="start-pod"><i></i><i></i></span>
+              <span class="start-pod"><i></i><i></i></span>
+              <span class="start-pod"><i></i><i></i></span>
+              <span class="start-pod"><i></i><i></i></span>
+              <span class="start-pod"><i></i><i></i></span>
+            </div>
+            <span class="start-label" id="start-label">READY</span>
+          </div>
+
+          <div class="hero-eyebrow" id="hero-eyebrow">
+            <b>洛阳理工学院 · 电子信息学院</b> · 2026 新建战队
+          </div>
+
+          <h1 class="hero-display-title">
+            <span class="line">洛理电信科协<span class="slash"> /</span></span>
+            <span class="line line--outline">智能汽车战队</span>
+          </h1>
+
+          <div>
+            <div class="hero-codename">
+              <span>暂用队名</span>
+              <span id="hero-full-alias">超级无敌暴龙战士联合假面骑士暴打奥特曼科技协会</span>
+            </div>
+          </div>
+
+          <p class="hero-lead-text" id="hero-intro"></p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn--primary" href="#s22-arenas">挑选适合你的第 22 届赛题组 →</a>
+            <a class="btn" href="training.html">五阶实训闯关</a>
+            <a class="btn" href="contest-watch.html">新规 Diff 对比</a>
+          </div>
+
+          <div class="hero-stats-bar" id="hero-stats" aria-label="战队基准事实"></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="shift-lights" id="shift-lights" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+
+          <div class="tacho" id="hero-tacho" role="button" tabindex="0" aria-label="按住表盘或按 R 键拉升转速">
+            <svg viewBox="0 0 400 400" fill="none">
+              <circle cx="200" cy="200" r="192" stroke="#23272f" stroke-width="1"/>
+              <circle cx="200" cy="200" r="186" stroke="rgba(255,255,255,0.05)" stroke-width="3.5"/>
+              <path id="tacho-arc-active" d="" stroke="#ff5a1f" stroke-width="3.5" stroke-linecap="round"/>
+              <g id="tacho-ticks"></g>
+              <g id="tacho-needle" transform="rotate(135 200 200)">
+                <line x1="200" y1="200" x2="366" y2="200" stroke="#ff5a1f" stroke-width="2.6" stroke-linecap="round"/>
+                <circle cx="356" cy="200" r="3" fill="#ff5a1f"/>
+              </g>
+            </svg>
+            <img class="tacho-crest" src="assets/img/kexie-logo.jpg" alt="洛阳理工学院电信科协院徽" width="164" height="164" />
+            <div class="tacho-readout">
+              <b id="tacho-rpm">3150</b>
+              <span>RPM</span>
+            </div>
+          </div>
+
+          <div class="tacho-hint">按住表盘或按 <kbd>R</kbd> 轰油门</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ruler-divider" aria-hidden="true"></div>
+
+    <!-- ==================== 01 / FEATURED LIVE SPECIMEN DECKS (Stringers Style) ==================== -->
+    <section class="section" id="specimens">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <small class="section-eyebrow">01 / CRAFT SPECIMENS</small>
+            <h2 class="section-title">在这里，亲手造一辆自己的智能车</h2>
+            <p class="section-desc">点选卡片内的图层缩略键，直接检视第 22 届黑金沉金板检录标准与零基础造车闭环。</p>
+          </div>
+          <a class="section-link" href="about.html#group-lab">进入 60FPS 小组仿真实验舱 →</a>
+        </div>
+
+        <div class="specimen-deck-list" id="specimen-decks-mount"></div>
+      </div>
+    </section>
+
+    <div class="ruler-divider" aria-hidden="true"></div>
+
+    <!-- ==================== 02 / S22 GROUP CATALOG + ?pick= COMPARISON BOARD ==================== -->
+    <section class="section" id="s22-arenas">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <small class="section-eyebrow">02 / SEASON 22 GROUP PICKER</small>
+            <h2 class="section-title">第 22 届新赛题 · 选组目录与并排对比</h2>
+            <p class="section-desc">不知道报哪个组？勾选 2–3 个感兴趣的小组立即展开并排对比看板，或点击卡片开启键盘流（← → / Space）速览。</p>
+          </div>
+          <a class="section-link" href="contest-watch.html?id=rule-general">查阅 22 届规则原文 Diff →</a>
+        </div>
+
+        <!-- Toolbar showing current picks / last picks preset -->
+        <div class="pick-toolbar">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;" id="pick-status-area"></div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="filter-pill" id="demo-pick-btn">一键示例对比：穿针引线 vs 曲径通幽 vs 楚河寻宝</button>
+          </div>
+        </div>
+
+        <!-- Dynamic ?pick= Side-by-Side Comparison Board -->
+        <div id="compare-board-mount"></div>
+
+        <!-- 6 Clean Group Specimen Cards -->
+        <div class="group-catalog-grid" id="group-catalog-grid"></div>
+      </div>
+    </section>
+
+    <div class="ruler-divider" aria-hidden="true"></div>
+
+    <!-- ==================== 03 / S21 VERIFIED PODIUM ==================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <small class="section-eyebrow">03 / VERIFIED HERITAGE</small>
+            <h2 class="section-title" id="season-title">洛理电信科协 · 第 21 届实绩底蕴</h2>
+            <p class="section-desc" id="season-note"></p>
+          </div>
+          <a class="section-link" href="news.html#honors">完整战绩台账 →</a>
+        </div>
+
+        <div class="podium" id="home-podium"></div>
+      </div>
+    </section>
+
+    <div class="ruler-divider" aria-hidden="true"></div>
+
+    <!-- ==================== 04 / BUILD-IN-PUBLIC JOURNAL (2026 Honest Build Log) ==================== -->
+    <section class="section" id="build-log">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <small class="section-eyebrow">04 / BUILD IN PUBLIC · 2026</small>
+            <h2 class="section-title">2026 新战队 · 从 0 到 1 实时建设日志</h2>
+            <p class="section-desc">不编造虚构满级数据——如实记录今年新战队组建、新赛题立项与实训推进的每一步。</p>
+          </div>
+          <a class="section-link" href="news.html">全部动态播报 →</a>
+        </div>
+
+        <div class="pulse-journal" id="build-journal-mount"></div>
+      </div>
+    </section>
+
+    <div class="ruler-divider" aria-hidden="true"></div>
+
+    <!-- ==================== 05 / OFFICIAL CHANNELS ==================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <small class="section-eyebrow">05 / CHANNELS</small>
+            <h2 class="section-title">官方阵地 · 洛理电子信息科协</h2>
+          </div>
+        </div>
+
+        <div class="grid-3" id="home-channels-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- KEYBOARD-FIRST SPLIT-PANE GROUP MODAL (?s=slug) -->
+  <div class="spec-modal-backdrop" id="group-modal" role="dialog" aria-modal="true" aria-label="赛题小组规格速览">
+    <div class="spec-modal">
+      <div class="spec-modal-body">
+        <div class="spec-modal-stage" id="modal-stage"></div>
+        <div class="spec-modal-info" id="modal-info"></div>
+      </div>
+      <div class="spec-modal-foot">
+        <div>
+          <span class="kbd-hint"><kbd>←</kbd><kbd>→</kbd> 切换小组</span>
+          <span class="kbd-hint"><kbd>Space</kbd> 加入/移出对比</span>
+          <span class="kbd-hint"><kbd>Esc</kbd> 关闭</span>
+        </div>
+        <button type="button" class="filter-pill" id="modal-close-btn">关闭窗口</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="data/site-config.js"></script>
+  <script src="data/about-data.js"></script>
+  <script src="data/news-data.js"></script>
+  <script src="assets/js/shell.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
