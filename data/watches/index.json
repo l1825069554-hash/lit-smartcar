@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06 18:15 UTC+8",
+  "syncedAt": "2026-12-10 15:37 UTC+8",
   "items": [
     {
       "id": "rule-general",
@@ -47,9 +47,9 @@
       "group": "调车工具链生态",
       "adapter": "gitee-release",
       "title": "逐飞助手 & 智能车高速 WiFi 图传 / 虚拟示波器上位机版本追踪",
-      "updatedAt": "2026-11-26",
-      "latestVersion": "v2.6.0",
-      "revisionsCount": 2
+      "updatedAt": "2026-12-10",
+      "latestVersion": "V1.2.7",
+      "revisionsCount": 3
     },
     {
       "id": "oss-chassis-hw",

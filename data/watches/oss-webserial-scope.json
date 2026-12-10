@@ -8,6 +8,12 @@
   "licenseNote": "智能车常用调参示波与图传上位机更新记录",
   "revisions": [
     {
+      "version": "V1.2.7",
+      "timestamp": "2026-12-10 15:37",
+      "note": "Gitee Release V1.2.7",
+      "content": "# Release V1.2.7\n\n这可能是V1版本最后的更新，之后我们将开始发布全新的V2版本。"
+    },
+    {
       "version": "v2.6.0",
       "timestamp": "2026-11-26 19:40",
       "note": "新增边线点集叠加绘制与多通道 CSV 离线回放定位",
